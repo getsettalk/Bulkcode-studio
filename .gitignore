@@ -1,0 +1,51 @@
+# Dependencies
+node_modules/
+
+
+
+# Build outputs
+dist/
+dist_electron/
+out/
+build/
+output/
+.vite/
+
+# Environment files
+.env
+.env.local
+.env.*.local
+
+# IDE & Editor
+.idea/
+.vscode/
+*.swp
+*.swo
+*.swn
+.DS_Store
+.project
+.classpath
+
+# Logs
+*.log
+logs/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# TypeScript
+*.tsbuildinfo
+*.map
+
+# Temporary files
+*.bak
+*.tmp
+coverage/
+
+# Electron & OS specific builds
+*.exe
+*.dmg
+*.app/
+*.zip
+*.tar.gz
+*.tgz
